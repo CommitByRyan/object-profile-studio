@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "toutiao": {
+      "command": "node",
+      "args": ["./src/mcp/toutiao-mcp.mjs"],
+      "env": {
+        "TOUTIAO_CDP_PORT": "9333"
+      }
+    },
+    "douyin": {
+      "command": "node",
+      "args": ["./src/mcp/douyin-mcp.mjs"],
+      "env": {
+        "DOUYIN_CDP_PORT": "9445"
+      }
+    }
+  }
+}

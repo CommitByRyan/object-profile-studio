@@ -1,0 +1,48 @@
+{
+  "name": "object-profile-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable Object Profile (万物剖面) production template: G0-G7 gates, Remotion visual baseline, fixed narration profile, and draft-first publishing MCP.",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render",
+    "browser:ensure": "remotion browser ensure",
+    "versions": "remotion versions",
+    "publish:toutiao": "node scripts/toutiao/cli.mjs",
+    "mcp:toutiao": "node src/mcp/toutiao-mcp.mjs",
+    "mcp:douyin": "node src/mcp/douyin-mcp.mjs",
+    "mcp:smoke": "node scripts/mcp/smoke.mjs --clean",
+    "mcp:douyin:smoke": "node scripts/mcp/douyin-smoke.mjs --clean",
+    "voice:narration": "python scripts/voice/build_narration.py"
+  },
+  "license": "MIT",
+  "packageManager": "pnpm@10.34.5",
+  "type": "module",
+  "dependencies": {
+    "@lucasmarkes/hairline": "^0.5.1",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "@remotion/cli": "4.0.550",
+    "@remotion/fonts": "4.0.550",
+    "@remotion/lottie": "4.0.550",
+    "@remotion/media": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "lottie-web": "^5.13.0",
+    "motion": "^15.0.2",
+    "playwright-core": "1.66.0",
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.550",
+    "three": "^0.187.0",
+    "tweakpane": "^4.0.5",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,8 @@
+interface:
+  display_name: "默认值视频"
+  short_description: "按 V03 视觉基准制作与验收万物剖面视频"
+  brand_color: "#DFB36A"
+  default_prompt: "Use $default-values-video to produce or revise a video without dropping below the V03 visual baseline."
+
+policy:
+  allow_implicit_invocation: true

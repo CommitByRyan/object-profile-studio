@@ -1,0 +1,22 @@
+{
+  "videoInput": [
+    "#root div[class*='container-drag'] input[accept^='video']",
+    "input[type=\"file\"][accept*=\"video\"]",
+    "input[type=\"file\"]"
+  ],
+  "title": [
+    "input[placeholder*=\"填写作品标题\"]",
+    "input[placeholder*=\"作品标题\"]",
+    "input[placeholder*=\"标题\"]",
+    "input.semi-input"
+  ],
+  "description": [
+    ".editor-kit-editor-container [contenteditable=\"true\"]",
+    "div[data-placeholder*=\"简介\"]",
+    "div[data-placeholder*=\"描述\"]",
+    "div[contenteditable=\"true\"]",
+    "textarea"
+  ],
+  "draft": ["text=存为草稿", "text=保存草稿", "text=存草稿"],
+  "publish": ["text=发布", "text=发布作品", ".button-publish"]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "default-values-v03",
+  "title": "为什么默认值总在替你做决定？",
+  "description": "一个默认勾选，如何把选择成本转嫁给用户。拆开设置页里最不起眼的那一行。",
+  "tags": ["产品设计", "默认值", "行为经济学"],
+  "video": "outputs/default-values-v03-silent.mp4",
+  "cover": "outputs/review/default-values-v03-voiced/frame-2s.png",
+  "pubDate": "2026-12-15 20:00:00",
+  "source": "万物剖面",
+  "outsideUrl": "https://example.com/v/default-values-v03",
+  "aiDisclosure": "本片含 AI 生成的示意图，事实与数字均来自公开来源",
+  "coverText": "默认不是中立的"
+}

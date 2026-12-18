@@ -1,0 +1,38 @@
+{
+  "videoInput": [
+    "input[type=\"file\"][accept*=\"video\"]",
+    "input[type=\"file\"][accept*=\"mp4\"]",
+    "input[type=\"file\"]"
+  ],
+  "title": [
+    "input[placeholder*=\"1～30\"]",
+    "input[placeholder*=\"0～30\"]",
+    "input[placeholder*=\"30 个字符\"]",
+    "input[placeholder*=\"个字符\"]",
+    "input.xigua-input.show-limit",
+    "textarea[placeholder*=\"标题\"]",
+    "input[placeholder*=\"标题\"]",
+    "textarea[maxlength=\"30\"]",
+    "textarea[maxlength=\"50\"]"
+  ],
+  "description": [
+    "textarea.byte-textarea.abstract",
+    "textarea.abstract",
+    "textarea[placeholder*=\"简介\"]",
+    "textarea[placeholder*=\"描述\"]",
+    "[contenteditable=\"true\"][data-placeholder*=\"简介\"]"
+  ],
+  "tags": [
+    "input.arco-input-tag-input",
+    ".tag-select-wrapper input",
+    "input[placeholder*=\"标签\"]",
+    "input[placeholder*=\"话题\"]"
+  ],
+  "coverButton": ["text=上传封面", "text=更换封面", "text=编辑封面"],
+  "coverInput": [
+    ".m-xigua-dialog input[type=\"file\"][accept*=\"image\"]",
+    "[role=\"dialog\"] input[type=\"file\"][accept*=\"image\"]",
+    "input[type=\"file\"][accept*=\"image\"]"
+  ],
+  "draft": ["text=保存草稿", "text=存草稿"]
+}

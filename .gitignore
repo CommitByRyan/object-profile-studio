@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+outputs/
+work/
+log/
+out/
+.env
+.env.*
+!.env.example
+*.local
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.pnpm-store/
